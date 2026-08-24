@@ -1,5 +1,6 @@
 # 🏙️ *Smart Cities Performance & Insights Dashboard*
 
+An interactive, data-driven Power BI dashboard designed to evaluate global smart cities across key developmental pillars. This project explores what drives a city's classification as "smart," helping users analyze urban trends based on their individual living priorities.
 
 ## **Project Overview :-**
 This project uses Power BI to analyze global smart city data, explore what drives a city's classification as "smart", and help users make data-driven decisions based on their personal living priorities (such as quality of life, sustainability, or public transit).
